@@ -16,7 +16,7 @@ def ftcs(nx, dt, t_end):
 
 # stable (r <= 0.5) vs unstable (r > 0.5)
 fig, ax = plt.subplots(1, 2, figsize=(10, 4))
-for a, dt in zip(ax, [0.2, 0.7]):
+for a, dt in zip(ax, [0.1, 0.7]):
     x, u, r = ftcs(nx=20, dt=dt, t_end=20)
     a.plot(x, u)
     a.set_title(f"dt={dt}, r={r:.2f}")

@@ -31,7 +31,7 @@ Stable for any r, tested up to r = 20.
 ![btcs](btcs_stability.png)
 
 ### Convergence
-Order in time: BTCS ≈ 0.98, Crank-Nicolson ≈ 2.01.
+Order in time: BTCS ≈ 0.98, Crank-Nicolson ≈ 2.07.
 ![convergence](convergence.png)
 
 ## Key findings
