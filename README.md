@@ -27,11 +27,11 @@ Stable for r = αΔt/Δx² ≤ 0.5, blows up for r > 0.5.
 ![ftcs](ftcs_stability.png)
 
 ### BTCS
-Stable for any r, tested up to r = [28].
+Stable for any r, tested up to r = 20.
 ![btcs](btcs_stability.png)
 
 ### Convergence
-Order in time: BTCS ≈ [1.0], Crank-Nicolson ≈ [2.0].
+Order in time: BTCS ≈ 0.98, Crank-Nicolson ≈ 2.01.
 ![convergence](convergence.png)
 
 ## Key findings
