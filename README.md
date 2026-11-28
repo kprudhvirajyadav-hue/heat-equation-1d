@@ -23,11 +23,11 @@ Parameters: L = 1, α = 0.01
 ![analytical](analytical.png)
 
 ### FTCS stability
-Stable for r = αΔt/Δx² ≤ 0.5, blows up for r > 0.5.
+Stable for r = αΔt/Δx² ≤ 0.5 (r = 0.4 shown), blows up for r > 0.5 (r = 2.8 shown).
 ![ftcs](ftcs_stability.png)
 
 ### BTCS
-Stable for any r, tested up to r = 20.
+Stable for any r, tested up to r = 20. Stability does not mean accuracy: at large dt (r = 20) the solution is smooth but visibly off the analytical curve, because time-stepping error grows with dt.
 ![btcs](btcs_stability.png)
 
 ### Convergence
